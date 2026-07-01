@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6b0063/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 舊雜譬喻經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T04/T04n0206.xml
+    old_id: T04n0206
+hash: sha256:2d63c747d7fc315a42583ab5bdec626be14c60b8c8f984b7d7245c0427147145
